@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="azul_principal">#1565C0</color>
+    <color name="azul_oscuro">#0D47A1</color>
+    <color name="azul_suave">#E3F2FD</color>
+    <color name="acento_naranja">#F57C00</color>
+    <color name="fondo_app">#F4F8FD</color>
+    <color name="superficie_tarjeta">#FFFFFF</color>
+    <color name="borde_suave">#D6E4F5</color>
+    <color name="texto_principal">#14213D</color>
+    <color name="texto_secundario">#5A6B82</color>
+
+    <color name="rosa_principal">#D86C94</color>
+    <color name="rosa_oscuro">#A63A63</color>
+    <color name="rosa_suave">#E3F2FD</color>
+
+    <color name="estado_disponible_bg">#E3F2FD</color>
+    <color name="estado_disponible_txt">#0D47A1</color>
+    <color name="estado_proceso_bg">#FFF3E0</color>
+    <color name="estado_proceso_txt">#E65100</color>
+    <color name="estado_adoptado_bg">#E8F5E9</color>
+    <color name="estado_adoptado_txt">#1B5E20</color>
+</resources>

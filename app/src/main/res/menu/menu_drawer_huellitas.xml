@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_principal"
+            android:icon="@android:drawable/ic_menu_compass"
+            android:title="Página principal" />
+        <item
+            android:id="@+id/nav_nueva_mascota"
+            android:icon="@android:drawable/ic_input_add"
+            android:title="Nueva mascota" />
+        <item
+            android:id="@+id/nav_postular_adopcion"
+            android:icon="@android:drawable/ic_menu_send"
+            android:title="Postular a adopción" />
+        <item
+            android:id="@+id/nav_ver_solicitudes"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Solicitudes de adopción" />
+        <item
+            android:id="@+id/nav_dar_adopcion"
+            android:icon="@android:drawable/ic_menu_edit"
+            android:title="Dar animales en adopción" />
+        <item
+            android:id="@+id/nav_usuario_acceso"
+            android:icon="@android:drawable/ic_lock_idle_lock"
+            android:title="Usuario (Acceso estado)" />
+    </group>
+</menu>
